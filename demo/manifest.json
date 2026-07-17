@@ -1,0 +1,24 @@
+{
+  "scenes": {
+    "5": {
+      "takes": ["5A-1", "5A-2"],
+      "scheduled_date": "2026-08-05",
+      "subtitle_segments": ["SUB-08", "SUB-09"]
+    },
+    "7": {
+      "takes": ["7A-1", "7B-1"],
+      "subtitle_segments": ["SUB-12", "SUB-13", "SUB-14"],
+      "timeline_segments": ["V1 00:14:30:00"]
+    },
+    "11": {
+      "takes": ["11A-1"],
+      "timeline_segments": ["V1 00:42:15:00", "V1 00:42:30:00"],
+      "subtitle_segments": ["SUB-28"]
+    },
+    "13": {
+      "takes": ["13A-1"],
+      "scheduled_date": "TBD",
+      "subtitle_segments": ["SUB-32"]
+    }
+  }
+}
